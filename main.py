@@ -2,7 +2,7 @@ from pathlib import Path
 
 
 # Praline-first, build backwards: 20.00g total, all nine public notes in
-# grams, 7-day maceration, patch-test last. 787 characters of the 800 cap,
+# grams, 7-day maceration, patch-test last. 781 characters of the 800 cap,
 # exact bytes, no trailing newline.
 entry = (
     "Praline-First Belle, inspired by La Vie Est Belle — 20g, 9 notes, "
